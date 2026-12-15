@@ -86,3 +86,25 @@
 #     print(num,"is not the multiple of 7.")
 # else:
 #     print("get lost")
+
+# list = [7, 2, 5, 3, 8, 1, 4, 9, 6, 0, 10, 40, 37]
+# list.append(10)
+# # print (list)
+# list.sort()
+# print (list)
+# list. reverse()
+# # print (list)
+# list.insert(4,"helooo")
+# print(list)
+
+# list1 = ["apple", "banana", "cherry "]
+# list1.append("orange")
+# print(list1)
+# list1.sort()
+# # print(list1)
+# list1.sort(reverse=True)
+# print(list1)
+# # list1.reverse()
+list = int(input("enter ur fav. movie : "))
+list = int(input("enter ur fav. movie : "))
+list = int(input("enter ur fav. movie : "))
